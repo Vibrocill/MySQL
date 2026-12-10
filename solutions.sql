@@ -2,7 +2,7 @@
 SELECT * FROM students WHERE first_name LIKE 'А%' AND birth_date >= '1996-01-01';
 
 -- Task 2
-SELECT * FROM students WHERE (score = 4 OR 5) AND id >10;
+SELECT * FROM students WHERE score IN (4, 5) AND id >10;
 
 -- Task 3
 SELECT * FROM students WHERE MONTH(birth_date) = 03 OR MONTH(birth_date) = 04  ORDER BY id ASC;
@@ -50,7 +50,7 @@ SELECT * FROM students WHERE first_name LIKE 'Т%' AND id > 50;
 SELECT * FROM students WHERE YEAR(birth_date) IN (1990, 1995, 2000);
 
 -- Task 18
-SELECT * FROM students WHERE score = 3 OR last_name LIKE 'B';
+SELECT * FROM students WHERE score = 3 OR last_name LIKE 'B%';
 
 -- Task 19
 SELECT * FROM students WHERE id > 10 AND MONTH(birth_date) IN (06, 07, 08);
@@ -59,13 +59,13 @@ SELECT * FROM students WHERE id > 10 AND MONTH(birth_date) IN (06, 07, 08);
 SELECT * FROM students ORDER BY score ASC, id ASC;
 
 -- Task 21
-SELECT MAX(first_name) FROM students WHERE first_name <= 5;
+SELECT * FROM students WHERE LENGTH(first_name) > 5;
 
 -- Task 22
 SELECT * FROM students WHERE last_name like '%n' AND score = 5;
 
 -- Task 23
-SELECT * FROM students WHERE YEAR(birth_date) >= 1999-01-01 ORDER BY birth_date ASC; 
+SELECT * FROM students WHERE YEAR(birth_date) >= '1999-01-01' ORDER BY birth_date ASC; 
 
 -- Task 24
 SELECT * FROM students WHERE id % 3 = 0;
