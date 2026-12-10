@@ -65,7 +65,7 @@ SELECT * FROM students WHERE LENGTH(first_name) > 5;
 SELECT * FROM students WHERE last_name like '%n' AND score = 5;
 
 -- Task 23
-SELECT * FROM students WHERE YEAR(birth_date) >= '1999-01-01' ORDER BY birth_date ASC; 
+SELECT * FROM students WHERE birth_date >= '1999-01-01' ORDER BY birth_date ASC; 
 
 -- Task 24
 SELECT * FROM students WHERE id % 3 = 0;
